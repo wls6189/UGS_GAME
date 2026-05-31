@@ -1,0 +1,12 @@
+D:\UnityProject\3D\UGS_Game\CloudeCodeReference\Project\bin\Release\net6.0\linux-x64\CloudeCodeReference.deps.json
+D:\UnityProject\3D\UGS_Game\CloudeCodeReference\Project\bin\Release\net6.0\linux-x64\CloudeCodeReference.dll
+D:\UnityProject\3D\UGS_Game\CloudeCodeReference\Project\bin\Release\net6.0\linux-x64\CloudeCodeReference.pdb
+D:\UnityProject\3D\UGS_Game\CloudeCodeReference\Project\obj\Release\net6.0\linux-x64\CloudeCodeReference.csproj.AssemblyReference.cache
+D:\UnityProject\3D\UGS_Game\CloudeCodeReference\Project\obj\Release\net6.0\linux-x64\CloudeCodeReference.GeneratedMSBuildEditorConfig.editorconfig
+D:\UnityProject\3D\UGS_Game\CloudeCodeReference\Project\obj\Release\net6.0\linux-x64\CloudeCodeReference.AssemblyInfoInputs.cache
+D:\UnityProject\3D\UGS_Game\CloudeCodeReference\Project\obj\Release\net6.0\linux-x64\CloudeCodeReference.AssemblyInfo.cs
+D:\UnityProject\3D\UGS_Game\CloudeCodeReference\Project\obj\Release\net6.0\linux-x64\CloudeCodeReference.csproj.CoreCompileInputs.cache
+D:\UnityProject\3D\UGS_Game\CloudeCodeReference\Project\obj\Release\net6.0\linux-x64\CloudeCodeReference.dll
+D:\UnityProject\3D\UGS_Game\CloudeCodeReference\Project\obj\Release\net6.0\linux-x64\refint\CloudeCodeReference.dll
+D:\UnityProject\3D\UGS_Game\CloudeCodeReference\Project\obj\Release\net6.0\linux-x64\CloudeCodeReference.pdb
+D:\UnityProject\3D\UGS_Game\CloudeCodeReference\Project\obj\Release\net6.0\linux-x64\ref\CloudeCodeReference.dll

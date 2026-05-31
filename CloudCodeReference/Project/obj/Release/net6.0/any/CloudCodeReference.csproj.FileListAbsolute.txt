@@ -1,0 +1,12 @@
+D:\UnityProject\3D\UGS_Game\CloudCodeReference\Project\bin\Release\net6.0\any\CloudCodeReference.deps.json
+D:\UnityProject\3D\UGS_Game\CloudCodeReference\Project\bin\Release\net6.0\any\CloudCodeReference.dll
+D:\UnityProject\3D\UGS_Game\CloudCodeReference\Project\bin\Release\net6.0\any\CloudCodeReference.pdb
+D:\UnityProject\3D\UGS_Game\CloudCodeReference\Project\obj\Release\net6.0\any\CloudCodeReference.csproj.AssemblyReference.cache
+D:\UnityProject\3D\UGS_Game\CloudCodeReference\Project\obj\Release\net6.0\any\CloudCodeReference.GeneratedMSBuildEditorConfig.editorconfig
+D:\UnityProject\3D\UGS_Game\CloudCodeReference\Project\obj\Release\net6.0\any\CloudCodeReference.AssemblyInfoInputs.cache
+D:\UnityProject\3D\UGS_Game\CloudCodeReference\Project\obj\Release\net6.0\any\CloudCodeReference.AssemblyInfo.cs
+D:\UnityProject\3D\UGS_Game\CloudCodeReference\Project\obj\Release\net6.0\any\CloudCodeReference.csproj.CoreCompileInputs.cache
+D:\UnityProject\3D\UGS_Game\CloudCodeReference\Project\obj\Release\net6.0\any\CloudCodeReference.dll
+D:\UnityProject\3D\UGS_Game\CloudCodeReference\Project\obj\Release\net6.0\any\refint\CloudCodeReference.dll
+D:\UnityProject\3D\UGS_Game\CloudCodeReference\Project\obj\Release\net6.0\any\CloudCodeReference.pdb
+D:\UnityProject\3D\UGS_Game\CloudCodeReference\Project\obj\Release\net6.0\any\ref\CloudCodeReference.dll

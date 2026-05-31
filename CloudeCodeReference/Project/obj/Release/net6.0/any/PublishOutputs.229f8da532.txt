@@ -1,0 +1,13 @@
+C:\Users\pc\AppData\Local\Temp\CloudeCodeReference\module-compilation-cross-platform\CloudeCodeReference.dll
+C:\Users\pc\AppData\Local\Temp\CloudeCodeReference\module-compilation-cross-platform\CloudeCodeReference.deps.json
+C:\Users\pc\AppData\Local\Temp\CloudeCodeReference\module-compilation-cross-platform\CloudeCodeReference.pdb
+C:\Users\pc\AppData\Local\Temp\CloudeCodeReference\module-compilation-cross-platform\Unity.Services.CloudCode.Apis.dll
+C:\Users\pc\AppData\Local\Temp\CloudeCodeReference\module-compilation-cross-platform\Unity.Services.CloudCode.Core.dll
+C:\Users\pc\AppData\Local\Temp\CloudeCodeReference\module-compilation-cross-platform\Google.Protobuf.dll
+C:\Users\pc\AppData\Local\Temp\CloudeCodeReference\module-compilation-cross-platform\Grpc.Core.Api.dll
+C:\Users\pc\AppData\Local\Temp\CloudeCodeReference\module-compilation-cross-platform\Grpc.Net.Client.dll
+C:\Users\pc\AppData\Local\Temp\CloudeCodeReference\module-compilation-cross-platform\Grpc.Net.Common.dll
+C:\Users\pc\AppData\Local\Temp\CloudeCodeReference\module-compilation-cross-platform\JsonSubTypes.dll
+C:\Users\pc\AppData\Local\Temp\CloudeCodeReference\module-compilation-cross-platform\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\pc\AppData\Local\Temp\CloudeCodeReference\module-compilation-cross-platform\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\pc\AppData\Local\Temp\CloudeCodeReference\module-compilation-cross-platform\Newtonsoft.Json.dll
